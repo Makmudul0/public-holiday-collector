@@ -1,0 +1,39 @@
+date,country,local_name,name,global,counties,types
+2026-01-01,GB,New Year's Day,New Year's Day,False,GB-ENG; GB-NIR; GB-SCT; GB-WLS,Public
+2026-01-01,US,New Year's Day,New Year's Day,True,,Public; Bank
+2026-01-02,GB,2 January,2 January,False,GB-SCT,Public
+2026-01-19,US,"Martin Luther King, Jr. Day","Martin Luther King, Jr. Day",True,,Public; Bank
+2026-02-12,US,Lincoln's Birthday,Lincoln's Birthday,False,US-CA; US-CT; US-IL; US-IN; US-KY; US-MI; US-NY; US-MO; US-OH,Observance
+2026-02-16,US,Washington's Birthday,Presidents Day,True,,Public; Bank
+2026-02-21,BD,শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস,International Mother Language Day,True,,Public
+2026-03-17,GB,Saint Patrick's Day,Saint Patrick's Day,False,GB-NIR,Public
+2026-03-26,BD,স্বাধীনতা ও জাতীয় দিবস,Independence and National Day,True,,Public
+2026-04-03,GB,Good Friday,Good Friday,True,,Public
+2026-04-03,US,Good Friday,Good Friday,False,US-CT; US-DE; US-HI; US-IN; US-KY; US-LA; US-NC; US-ND; US-NJ; US-TN,Public
+2026-04-03,US,Good Friday,Good Friday,False,US-TX,Optional
+2026-04-06,GB,Easter Monday,Easter Monday,False,GB-ENG; GB-WLS; GB-NIR,Public
+2026-04-14,BD,নববর্ষ,Bengali New Year,True,,Public
+2026-05-01,BD,মে দিবস,Labour Day,True,,Public
+2026-05-04,GB,Early May Bank Holiday,Early May Bank Holiday,True,,Public
+2026-05-08,US,Truman Day,Truman Day,False,US-MO,School; Authorities
+2026-05-25,GB,Spring Bank Holiday,Spring Bank Holiday,True,,Public
+2026-05-25,US,Memorial Day,Memorial Day,True,,Public; Bank
+2026-06-15,GB,World Cup Bank Holiday,World Cup Bank Holiday,False,GB-SCT,Public
+2026-06-19,US,Juneteenth National Independence Day,Juneteenth National Independence Day,True,,Public; Bank
+2026-07-03,US,Independence Day,Independence Day,True,,Public; Bank
+2026-07-13,GB,Battle of the Boyne,Battle of the Boyne,False,GB-NIR,Public
+2026-08-03,GB,Summer Bank Holiday,Summer Bank Holiday,False,GB-SCT,Public
+2026-08-05,BD,জুলাই গণঅভ্যুত্থান দিবস,July Mass Uprising Day,True,,Public
+2026-08-31,GB,Summer Bank Holiday,Summer Bank Holiday,False,GB-ENG; GB-WLS; GB-NIR,Public
+2026-09-07,US,Labor Day,Labour Day,True,,Public; Bank
+2026-10-12,US,Columbus Day,Columbus Day,False,US-AL; US-AZ; US-CO; US-CT; US-GA; US-ID; US-IL; US-IN; US-IA; US-KS; US-KY; US-LA; US-ME; US-MD; US-MA; US-MS; US-MO; US-MT; US-NE; US-NH; US-NJ; US-NM; US-NY; US-NC; US-OH; US-OK; US-PA; US-RI; US-SC; US-TN; US-UT; US-VA; US-WV,Public
+2026-10-12,US,Columbus Day,Columbus Day,True,,Bank
+2026-10-12,US,Indigenous Peoples' Day,Indigenous Peoples' Day,False,US-AK; US-AL; US-CA; US-HI; US-IA; US-LA; US-ME; US-MI; US-MN; US-NC; US-NE; US-NM; US-OK; US-OR; US-SD; US-TX; US-VA; US-VT; US-WI,Public
+2026-11-11,US,Veterans Day,Veterans Day,True,,Public; Bank
+2026-11-26,US,Thanksgiving Day,Thanksgiving Day,True,,Public; Bank
+2026-11-30,GB,Saint Andrew's Day,Saint Andrew's Day,False,GB-SCT,Public
+2026-12-16,BD,বিজয় দিবস,Victory Day,True,,Public
+2026-12-25,BD,বড়দিন,Christmas Day,True,,Public
+2026-12-25,GB,Christmas Day,Christmas Day,True,,Public
+2026-12-25,US,Christmas Day,Christmas Day,True,,Public; Bank
+2026-12-28,GB,Boxing Day,St. Stephen's Day,True,,Public
